@@ -7,8 +7,8 @@ from telegram.constants import ParseMode
 from core_solver import QureoClient, SPXClient
 import database as db
 
-BOT_TOKEN = "ضع_التوكن_الخاص_بك_هنا"
-ADMIN_ID = 123456789 # ضع الـ ID الخاص بك
+BOT_TOKEN = "9206916414:AAEr1PFbSOuR2NjbkuvRTMuat_I3UnfR-Tw"
+ADMIN_ID = 9067196275 # ضع الـ ID الخاص بك
 OWNER_USERNAME = "@f_v_o12"
 
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
